@@ -1,19 +1,5 @@
 [
   {
-    "timestamp": "2026-11-05T19:37:57Z",
-    "date": "2026-11-05",
-    "run_mode": "job",
-    "status": "success",
-    "posts_raw": 0,
-    "posts_unique": 0,
-    "posts_scored": 0,
-    "posts_written": 0,
-    "keywords_count": 6,
-    "apify_cost_usd": -1.0,
-    "apify_duration_seconds": 0.0,
-    "pipeline_duration_seconds": 9.6
-  },
-  {
     "timestamp": "2026-11-06T14:45:50Z",
     "date": "2026-11-06",
     "run_mode": "freelance",
@@ -1249,6 +1235,20 @@
     "timestamp": "2026-12-05T16:04:47Z",
     "date": "2026-12-05",
     "run_mode": "freelance",
+    "status": "success",
+    "posts_raw": 0,
+    "posts_unique": 0,
+    "posts_scored": 0,
+    "posts_written": 0,
+    "keywords_count": 6,
+    "apify_cost_usd": -1.0,
+    "apify_duration_seconds": 0.0,
+    "pipeline_duration_seconds": 3.8
+  },
+  {
+    "timestamp": "2026-12-05T16:29:11Z",
+    "date": "2026-12-05",
+    "run_mode": "job",
     "status": "success",
     "posts_raw": 0,
     "posts_unique": 0,
